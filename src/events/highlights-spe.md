@@ -1,13 +1,13 @@
 ---
-title: Highlights of SPE 2027
-tagline: A workshop at PPoPP-27 on software performance engineering
+title: PPoPP '27 workshop on highlights of SPE
+tagline: Join us to discuss the year's highlights in software performance engineering
 author: Bruce Hoppe
 event_date: March 2027 (TBA)
 #reg_deadline: January 10, 2025
 #image: /img/HPEC-logo.jpg
 eleventyComputed:
   eleventyNavigation:
-    key: SPE highlights '27
+    key: PPoPP '27 Workshop
     parent: Events
     order: 0
 tags:
