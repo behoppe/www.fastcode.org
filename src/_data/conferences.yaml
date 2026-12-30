@@ -9,9 +9,9 @@
   start: 2027-06-05
   submit: late February
 - shortName: PPoPP
-  url: https://ppopp26.sigplan.org/
-  date: Jan 2027
-  start: 2027-01-31
+  url: https://ppopp27.sigplan.org/
+  date: Mar 20-24, 2027
+  start: 2027-03-20
   submit: mid August
 - shortName: IPDPS
   url: https://www.ipdps.org/
@@ -70,13 +70,13 @@
   submit: mid April
 - shortName: SIGCSE
   url: https://www.sigcse.org/
-  date: Feb 2027
-  start: 2027-02-26
+  date: Feb 17-20, 2027
+  start: 2027-02-17
   submit: mid July
 - shortName: CGO
   url: https://conf.researchr.org/series/cgo
-  date: Jan 2027
-  start: 2027-01-31
+  date: Mar 20-24 2027
+  start: 2027-03-20
   submit: late May (R1), mid Sept (R2)
 - shortName: ICS
   url: https://www.ics-conference.org/

@@ -63,12 +63,19 @@ conferences.
 
 # Planned Activities
 
+{% alert %}
+The half-day workshop will happen either March 20 or 21 at [PPoPP'27](https://ppopp27.sigplan.org/). We will announce the date here as soon as it's available.
+{% endalert %}
+
 * **Invited talks:** We will invite distinguished speakers recognized for high-impact contributions in algorithms, compilers, and hardware.  
 
 * **Contributed talks:** We will solicit proposals from the broader community. Submissions will include an abstract and up to two pages of description. Each submission will undergo peer review, and accepted talks will be presented at the workshop.  
 
 * **Panel discussion:** To conclude the workshop, we will hold a panel session where speakers and participants can discuss open challenges, research directions, and opportunities for collaboration.  
 
+# Keynote Speaker
+
+Pradeep Dubey (Intel)
 
 # Organizing Team
 
@@ -79,3 +86,13 @@ conferences.
     [yihans@cs.ucr.edu](yihans@cs.ucr.edu)
 
 
+# Program Committee
+
+- Florina Ciorba (University of Basel)
+- Albert Cohen (Google)
+- I-Ting (Angelina) Lee (Washington University in St. Louis)
+- Tim Mattson (Retired)
+- John Mellor-Crummey (Rice University)
+- Roberto Palmieri (Lehigh)
+- Yihan Sun (University of California, Riverside)
+- Jan Wassenberg (Google)
